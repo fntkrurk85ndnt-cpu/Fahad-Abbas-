@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Meta</string>
+    <string name="auth_headline">Connect effortlessly on Meta</string>
+    <string name="auth_subtitle">Real-time rooms, direct messages, polls, and photo sharing — verified with your Google Gmail and phone number.</string>
+    <string name="auth_continue_google">Continue with Google</string>
+    <string name="auth_feature_gmail">Google Gmail verified identity</string>
+    <string name="auth_feature_phone">Phone number profile linking</string>
+    <string name="auth_feature_chat">Open rooms, DMs, reactions &amp; polls</string>
+
+    <string name="onboarding_title">Complete your Meta profile</string>
+    <string name="onboarding_subtitle">Add your phone number and chat handle so people can find and message you.</string>
+    <string name="onboarding_gmail_label">Verified Google Gmail</string>
+    <string name="onboarding_phone_label">Phone Number</string>
+    <string name="onboarding_phone_hint">300 1234567</string>
+    <string name="onboarding_name_label">Display Name</string>
+    <string name="onboarding_username_label">Username</string>
+    <string name="onboarding_bio_label">Bio (optional)</string>
+    <string name="onboarding_submit">Save &amp; Enter Meta</string>
+
+    <string name="nav_chats">Chats</string>
+    <string name="nav_rooms">Rooms</string>
+    <string name="nav_people">People</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="search_chats_hint">Search chats, rooms, or people…</string>
+    <string name="search_people_hint">Search people by name or @username…</string>
+    <string name="search_messages_hint">Search messages in this chat…</string>
+
+    <string name="action_new_room">New Room</string>
+    <string name="action_message">Message</string>
+    <string name="action_send">Send</string>
+    <string name="action_reply">Reply</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_pin">Pin</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_sign_out">Sign Out</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_create">Create</string>
+
+    <string name="composer_placeholder">Write a message…</string>
+    <string name="composer_photo_desc">Attach photo</string>
+    <string name="composer_poll_desc">Create poll</string>
+    <string name="composer_send_desc">Send message</string>
+    <string name="empty_messages_title">Say hello on Meta</string>
+    <string name="empty_messages_body">Start the conversation with a message, photo, or live poll.</string>
+    <string name="empty_chats_title">No conversations yet</string>
+    <string name="empty_chats_body">Join a public room or message someone from the People tab.</string>
+    <string name="empty_people_title">No other users found yet</string>
+    <string name="empty_people_body">Invite friends to sign in with Google and phone number to chat here.</string>
+</resources>
